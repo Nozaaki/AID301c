@@ -1,0 +1,25 @@
+{
+  "best_model": "logistic_regression",
+  "metrics": {
+    "baseline": {
+      "accuracy": 0.8766666666666667,
+      "f1": 0.0,
+      "roc_auc": 0.5
+    },
+    "logistic_regression": {
+      "accuracy": 0.71,
+      "f1": 0.32558139534883723,
+      "roc_auc": 0.6759839687596343
+    },
+    "random_forest": {
+      "accuracy": 0.8133333333333334,
+      "f1": 0.125,
+      "roc_auc": 0.5753262768471894
+    },
+    "gradient_boosting": {
+      "accuracy": 0.8633333333333333,
+      "f1": 0.046511627906976744,
+      "roc_auc": 0.6680197307573733
+    }
+  }
+}

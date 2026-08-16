@@ -1,0 +1,3 @@
+country_name,customers,churn_rate,avg_streams,avg_age
+singapore,229,0.284,18.432,37.537
+united_states,540,0.085,27.82,37.848

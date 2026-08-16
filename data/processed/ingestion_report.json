@@ -1,0 +1,34 @@
+{
+  "input_rows": 1212,
+  "input_columns": [
+    "customer_id",
+    "country_name",
+    "age",
+    "num_streams",
+    "subscriber_type",
+    "is_subscriber"
+  ],
+  "missing_before": {
+    "customer_id": 0,
+    "country_name": 0,
+    "age": 48,
+    "num_streams": 97,
+    "subscriber_type": 24,
+    "is_subscriber": 0
+  },
+  "duplicate_rows_removed": 12,
+  "output_rows": 1200,
+  "missing_after": {
+    "customer_id": 0,
+    "country_name": 0,
+    "age": 0,
+    "num_streams": 0,
+    "subscriber_type": 0,
+    "is_subscriber": 0,
+    "churn": 0
+  },
+  "columns_dropped": [],
+  "columns_added": [
+    "churn"
+  ]
+}
